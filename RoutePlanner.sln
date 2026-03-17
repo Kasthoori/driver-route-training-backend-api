@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{32F09841-9C0C-4CE6-BD50-A68D4DB20E11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoutePlanner.Api", "src\RoutePlanner.Api\RoutePlanner.Api.csproj", "{6584F4F2-3CE7-4E26-9F1D-ABC8B5656343}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoutePlanner.Application", "src\RoutePlanner.Application\RoutePlanner.Application.csproj", "{A5187D5F-70B7-4516-AE42-1E16053305DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoutePlanner.Domain", "src\RoutePlanner.Domain\RoutePlanner.Domain.csproj", "{A97D8A7F-4C75-4579-94A6-81957279D125}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoutePlanner.Infrastructure", "src\RoutePlanner.Infrastructure\RoutePlanner.Infrastructure.csproj", "{08428038-2E13-4DDC-9C5F-32CC6268D516}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{D50EDAB9-B206-48F2-9A97-A713D218F03E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoutePlanner.Application.Tests", "tests\RoutePlanner.Application.Tests\RoutePlanner.Application.Tests.csproj", "{62EF2A35-C031-45D7-A0AD-FA9B085F03DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoutePlanner.Api.Tests", "tests\RoutePlanner.Api.Tests\RoutePlanner.Api.Tests.csproj", "{9385672E-E3C7-4E20-A3C1-2FA427417474}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6584F4F2-3CE7-4E26-9F1D-ABC8B5656343}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6584F4F2-3CE7-4E26-9F1D-ABC8B5656343}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6584F4F2-3CE7-4E26-9F1D-ABC8B5656343}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6584F4F2-3CE7-4E26-9F1D-ABC8B5656343}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5187D5F-70B7-4516-AE42-1E16053305DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5187D5F-70B7-4516-AE42-1E16053305DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5187D5F-70B7-4516-AE42-1E16053305DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5187D5F-70B7-4516-AE42-1E16053305DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A97D8A7F-4C75-4579-94A6-81957279D125}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A97D8A7F-4C75-4579-94A6-81957279D125}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A97D8A7F-4C75-4579-94A6-81957279D125}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A97D8A7F-4C75-4579-94A6-81957279D125}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08428038-2E13-4DDC-9C5F-32CC6268D516}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08428038-2E13-4DDC-9C5F-32CC6268D516}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08428038-2E13-4DDC-9C5F-32CC6268D516}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08428038-2E13-4DDC-9C5F-32CC6268D516}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62EF2A35-C031-45D7-A0AD-FA9B085F03DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62EF2A35-C031-45D7-A0AD-FA9B085F03DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62EF2A35-C031-45D7-A0AD-FA9B085F03DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62EF2A35-C031-45D7-A0AD-FA9B085F03DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9385672E-E3C7-4E20-A3C1-2FA427417474}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9385672E-E3C7-4E20-A3C1-2FA427417474}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9385672E-E3C7-4E20-A3C1-2FA427417474}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9385672E-E3C7-4E20-A3C1-2FA427417474}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6584F4F2-3CE7-4E26-9F1D-ABC8B5656343} = {32F09841-9C0C-4CE6-BD50-A68D4DB20E11}
+		{A5187D5F-70B7-4516-AE42-1E16053305DA} = {32F09841-9C0C-4CE6-BD50-A68D4DB20E11}
+		{A97D8A7F-4C75-4579-94A6-81957279D125} = {32F09841-9C0C-4CE6-BD50-A68D4DB20E11}
+		{08428038-2E13-4DDC-9C5F-32CC6268D516} = {32F09841-9C0C-4CE6-BD50-A68D4DB20E11}
+		{62EF2A35-C031-45D7-A0AD-FA9B085F03DF} = {D50EDAB9-B206-48F2-9A97-A713D218F03E}
+		{9385672E-E3C7-4E20-A3C1-2FA427417474} = {D50EDAB9-B206-48F2-9A97-A713D218F03E}
+	EndGlobalSection
+EndGlobal
